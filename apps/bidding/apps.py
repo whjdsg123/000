@@ -5,3 +5,6 @@ class BiddingConfig(AppConfig):
     default_auto_field = 'django.db.models.BigAutoField'
     name = 'apps.bidding'
     verbose_name = '招投标管理'
+
+    def ready(self):
+        import apps.bidding.signals
